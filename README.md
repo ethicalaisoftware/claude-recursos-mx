@@ -42,6 +42,9 @@ si, y un ejemplo de entrada/salida con datos sinteticos.
 - `buzon_tributario_sat_resumen.md` - resumir en lenguaje sencillo y
   clasificar por urgencia las notificaciones del Buzon Tributario del
   SAT.
+- `nom035_resumen_resultados.md` - resumir en lenguaje sencillo una
+  tabla ya agregada (sin datos personales) de resultados de la guia
+  de referencia NOM-035, por categoria y nivel de riesgo.
 
 ### `skills/`
 
@@ -63,6 +66,7 @@ para que puedas probarlos sin exponer nada real:
 - `cfdi_ejemplo_sintetico.xml`
 - `aviso_privacidad_ejemplo_sintetico.txt`
 - `buzon_tributario_ejemplo_sintetico.txt`
+- `nom035_resumen_ejemplo_sintetico.txt`
 
 ## Como usarlos
 

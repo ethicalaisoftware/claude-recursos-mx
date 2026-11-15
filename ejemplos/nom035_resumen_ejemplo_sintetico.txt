@@ -1,0 +1,21 @@
+EJEMPLO SINTETICO - datos de entrada ficticios para probar el prompt
+"nom035_resumen_resultados". Ninguno de estos datos corresponde a
+una empresa o persona real. Son solo categorias agregadas y nivel de
+riesgo, sin nombres, numeros de empleado ni ningun otro dato
+personal.
+
+Empresa ficticia: Ferreteria El Tornillo Feliz SA de CV
+
+Categoria: Ambiente de trabajo - Nivel: Bajo
+Categoria: Factores propios de la actividad (carga de trabajo) - Nivel: Alto
+Categoria: Organizacion del tiempo de trabajo - Nivel: Medio
+Categoria: Liderazgo - Nivel: Muy alto
+Categoria: Relaciones en el trabajo - Nivel: Bajo
+Categoria: Entorno organizacional - Nivel: Nulo
+
+---
+
+Este archivo es solo para pruebas. Usa estos datos (o modifica estos
+mismos niveles) con el prompt correspondiente en vez de pegar una
+tabla real de resultados de NOM-035 mientras pruebas el resultado.
+Nunca subas aqui una tabla con datos personales de trabajadores.
