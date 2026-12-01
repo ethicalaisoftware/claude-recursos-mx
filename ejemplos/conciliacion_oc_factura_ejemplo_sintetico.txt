@@ -1,0 +1,54 @@
+EJEMPLO SINTETICO - NO ES UNA ORDEN DE COMPRA NI UNA FACTURA REAL.
+Proveedor, RFC, cantidades y montos son inventados unicamente para
+probar la skill de conciliacion de ordenes de compra vs facturas de
+este repositorio.
+
+=== ORDEN DE COMPRA ===
+
+OC: OC-2026-00456
+Proveedor: Suministros Ficticios del Norte SA de CV
+RFC proveedor: SFN010101AA1
+Moneda: MXN
+
+Partidas:
+1. Papel bond carta, caja 10 paquetes - Cantidad: 20 - Precio unitario: 450.00 - Importe: 9,000.00
+2. Toner generico compatible, pieza - Cantidad: 8 - Precio unitario: 320.00 - Importe: 2,560.00
+3. Servicio de mantenimiento preventivo de impresoras - Cantidad: 1 - Precio unitario: 1,500.00 - Importe: 1,500.00
+
+Total OC: 13,060.00 MXN
+
+=== FACTURA 1 (parcial) ===
+
+Factura: F-8891 (folio ficticio)
+Proveedor: Suministros Ficticios del Norte SA de CV
+RFC proveedor: SFN010101AA1
+Moneda: MXN
+
+Partidas:
+1. Papel bond carta, caja 10 paquetes - Cantidad: 20 - Precio unitario: 450.00 - Importe: 9,000.00
+2. Toner generico compatible, pieza - Cantidad: 8 - Precio unitario: 340.00 - Importe: 2,720.00
+
+Subtotal: 11,720.00
+IVA (16%): 1,875.20
+Total factura: 13,595.20 MXN
+
+=== FACTURA 2 (parcial, pendiente) ===
+
+Aun no se ha recibido factura por la partida 3 (servicio de
+mantenimiento preventivo, 1,500.00 MXN).
+
+=== RESULTADO ESPERADO AL APLICAR LA SKILL (resumen) ===
+
+- Partida 1 (papel bond): [OK] cantidad y precio coinciden con la OC.
+- Partida 2 (toner): [ERROR] precio unitario facturado (340.00) es
+  mayor al de la OC (320.00); diferencia de 20.00 por pieza,
+  160.00 en total sobre 8 piezas.
+- Partida 3 (mantenimiento): [ADVERTENCIA] aun no facturada; queda
+  pendiente 1,500.00 MXN de la OC.
+- Totales: facturado a la fecha 13,595.20 MXN contra 13,060.00 MXN de
+  OC (considerando solo las partidas 1 y 2, el total correcto segun
+  OC para esas dos partidas seria 11,560.00 + IVA); hay sobre-costo en
+  la partida 2.
+
+Veredicto: Detener pago de la partida 2 hasta aclarar el precio
+unitario con el proveedor; partida 3 sigue pendiente de facturar.

@@ -48,8 +48,8 @@ si, y un ejemplo de entrada/salida con datos sinteticos.
 
 ### `skills/`
 
-Dos ejemplos de "Claude Skills" (carpeta con `SKILL.md` en formato
-Agent Skills) que empaquetan el conocimiento de los dos prompts mas
+Ejemplos de "Claude Skills" (carpeta con `SKILL.md` en formato
+Agent Skills) que empaquetan el conocimiento de prompts mas
 especializados, para usarse con Claude Code o cualquier runtime que
 soporte skills.
 
@@ -57,6 +57,9 @@ soporte skills.
   de un CFDI.
 - `skills/lfpdppp-aviso-privacidad/` - skill para generar avisos de
   privacidad simplificados.
+- `skills/conciliacion-oc-factura/` - skill para conciliar una orden
+  de compra contra una o varias facturas recibidas (cantidades,
+  precios, totales) antes de aprobar el pago.
 
 ### `ejemplos/`
 
@@ -67,6 +70,7 @@ para que puedas probarlos sin exponer nada real:
 - `aviso_privacidad_ejemplo_sintetico.txt`
 - `buzon_tributario_ejemplo_sintetico.txt`
 - `nom035_resumen_ejemplo_sintetico.txt`
+- `conciliacion_oc_factura_ejemplo_sintetico.txt`
 
 ## Como usarlos
 
